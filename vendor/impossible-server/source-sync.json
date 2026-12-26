@@ -3,7 +3,7 @@
   "product": "impossible-server-source-snapshot",
   "foundation_api_version": "0.1.0",
   "provisional": true,
-  "provisional_source_tree_sha256": "4393c80ec741d15a1a972c182eac617d9f442554cae663ada1f39939dc6c66fa",
+  "provisional_source_tree_sha256": "edde7efc3c4680ac813525e3a5178ae2cea9083a821d7c9678df18d58a9e9704",
   "license": {
     "expression": "MIT OR Apache-2.0",
     "files": [
@@ -20,12 +20,12 @@
   "files": [
     {
       "path": "Cargo.lock",
-      "sha256": "c307e56b427045c107b5ab2f2ac7a32e351ab5e5873590d620c05730995643c8",
-      "size": 3273
+      "sha256": "44f698ab593edc515aa1bb5da1db0ddc7c41b9dc2390a25ae4502309115d7053",
+      "size": 3271
     },
     {
       "path": "Cargo.toml",
-      "sha256": "d636cb6dba6aca84a22d7db5424943af77d5143d3fdd98f54ec0acb1dbc53bfa",
+      "sha256": "fa73790c981f57a3e4edf8aa37ead439d6fc6fa004d8f905c96fbff6de56fc96",
       "size": 663
     },
     {

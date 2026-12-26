@@ -5,5 +5,5 @@
   "provisional": true,
   "vendor_path": "vendor/impossible-server",
   "manifest_path": "vendor/impossible-server/source-sync.json",
-  "expected_source_tree_sha256": "4393c80ec741d15a1a972c182eac617d9f442554cae663ada1f39939dc6c66fa"
+  "expected_source_tree_sha256": "edde7efc3c4680ac813525e3a5178ae2cea9083a821d7c9678df18d58a9e9704"
 }

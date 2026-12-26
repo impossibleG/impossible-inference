@@ -13,7 +13,7 @@ license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
 impossible-server-core = { version = "=0.1.0", path = "crates/impossible-server-core" }
-tokio = "=1.48.0"
+tokio = "=1.51.7"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

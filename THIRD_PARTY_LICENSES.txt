@@ -260,7 +260,7 @@ DECLARED-LICENSE: Zlib
 UPSTREAM: https://github.com/orlp/foldhash
 TEXT: 1d4c38d56650edc2c673cadbec74bec14db1fe8f2f10f4e3477dcbb49563be40 [crate] LICENSE
 
-PACKAGE: form_urlencoded 1.2.2
+PACKAGE: form_urlencoded 1.2.3
 DECLARED-LICENSE: MIT OR Apache-2.0
 UPSTREAM: https://github.com/servo/rust-url
 TEXT: a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2 [crate] LICENSE-APACHE
@@ -615,7 +615,7 @@ UPSTREAM: https://github.com/taiki-e/pin-project
 TEXT: 0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594 [crate] LICENSE-APACHE
 TEXT: 23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3 [crate] LICENSE-MIT
 
-PACKAGE: pin-project-lite 0.2.17
+PACKAGE: pin-project-lite 0.2.19
 DECLARED-LICENSE: Apache-2.0 OR MIT
 UPSTREAM: https://github.com/taiki-e/pin-project-lite
 TEXT: 0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594 [crate] LICENSE-APACHE
@@ -709,7 +709,7 @@ DECLARED-LICENSE: MIT
 UPSTREAM: https://github.com/stepancheg/rust-protoc-bin-vendored/
 TEXT: 97f87ebf609130eec2ce0aa518042309ac58f9787828512b4eea9caad52f6d79 [declared-license] MIT-metadata-fallback
 
-PACKAGE: pulldown-cmark 0.13.4
+PACKAGE: pulldown-cmark 0.13.6
 DECLARED-LICENSE: MIT
 UPSTREAM: https://github.com/raphlinus/pulldown-cmark
 TEXT: c4f10f55904bdb9f27d3fbf94c354926d6cfe8b982276e556238c258941b243b [crate] LICENSE
@@ -840,7 +840,7 @@ TEXT: a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2 [crate] L
 TEXT: a6c48161a09acc75a0e25503bab66a731eb5fba5392ed4bb4743e4ba5085327a [crate] LICENSE-Apache-2.0_WITH_LLVM-exception
 TEXT: 23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3 [crate] LICENSE-MIT
 
-PACKAGE: rustls 0.23.46
+PACKAGE: rustls 0.23.49
 DECLARED-LICENSE: Apache-2.0 OR ISC OR MIT
 UPSTREAM: https://github.com/rustls/rustls
 TEXT: a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2 [crate] LICENSE-APACHE
@@ -853,7 +853,7 @@ UPSTREAM: https://github.com/rustls/pki-types
 TEXT: 45fd05c4865e7c350b98ad7ac50e1b15462d49af4a91e9b0c9dd933dc9a69742 [crate] LICENSE-APACHE
 TEXT: 9117d922e667125508dde62b02c1f57ed22f5ad21eb536aa2e2d99e1c796e639 [crate] LICENSE-MIT
 
-PACKAGE: rustls-webpki 0.103.16
+PACKAGE: rustls-webpki 0.103.17
 DECLARED-LICENSE: ISC
 UPSTREAM: https://github.com/rustls/webpki
 TEXT: 5b698ca13897be3afdb7174256fa1574f8c6892b8bea1a66dd6469d3fe27885a [crate] LICENSE
@@ -888,7 +888,7 @@ UPSTREAM: https://github.com/serde-rs/serde
 TEXT: 62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a [crate] LICENSE-APACHE
 TEXT: 23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3 [crate] LICENSE-MIT
 
-PACKAGE: serde_json 1.0.145
+PACKAGE: serde_json 1.0.157
 DECLARED-LICENSE: MIT OR Apache-2.0
 UPSTREAM: https://github.com/serde-rs/json
 TEXT: 62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a [crate] LICENSE-APACHE
@@ -1026,12 +1026,12 @@ TEXT: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30 [crate] L
 TEXT: fd80a26fbb3f644af1fa994134446702932968519797227e07a1368dea80f0bc [crate] LICENSE-MIT.md
 TEXT: 84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151 [crate] LICENSE-ZLIB.md
 
-PACKAGE: tokio 1.48.0
+PACKAGE: tokio 1.51.7
 DECLARED-LICENSE: MIT
 UPSTREAM: https://github.com/tokio-rs/tokio
 TEXT: 253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552 [crate] LICENSE
 
-PACKAGE: tokio-macros 2.6.1
+PACKAGE: tokio-macros 2.7.2
 DECLARED-LICENSE: MIT
 UPSTREAM: https://github.com/tokio-rs/tokio
 TEXT: 0b83dc40cba89b9922bb84b0a9c7d2768ce37c1d7e138b7424fd4549915778c9 [crate] LICENSE
@@ -1164,7 +1164,7 @@ DECLARED-LICENSE: ISC
 UPSTREAM: https://github.com/briansmith/untrusted
 TEXT: 7abd9b6960dcf7d4d0a48606a5b71bfe37d472db68d70637f3a58a56785f1621 [crate] LICENSE.txt
 
-PACKAGE: url 2.5.8
+PACKAGE: url 2.5.9
 DECLARED-LICENSE: MIT OR Apache-2.0
 UPSTREAM: https://github.com/servo/rust-url
 TEXT: a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2 [crate] LICENSE-APACHE
@@ -1262,7 +1262,7 @@ UPSTREAM: https://github.com/daxpedda/web-time
 TEXT: 54a744942eb3fa63a74d8d359989ed6962c04f3f10ff20cfa08ff8aa7efbe4e6 [crate] LICENSE-APACHE
 TEXT: f428305bbf2e70fbd807af0f3c7ac1b7acfb95311640f451e9d2e48db6d7e96b [crate] LICENSE-MIT
 
-PACKAGE: webpki-roots 1.0.10
+PACKAGE: webpki-roots 1.0.12
 DECLARED-LICENSE: CDLA-Permissive-2.0
 UPSTREAM: https://github.com/rustls/webpki-roots
 TEXT: e271993808fec50ab29350b39539cdec611a9103f827e0aa26d61da70e2d33f8 [crate] LICENSE
@@ -1380,7 +1380,7 @@ DECLARED-LICENSE: Unicode-3.0
 UPSTREAM: https://github.com/unicode-org/icu4x
 TEXT: f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2 [crate] LICENSE
 
-PACKAGE: yoke-derive 0.8.3
+PACKAGE: yoke-derive 0.8.4
 DECLARED-LICENSE: Unicode-3.0
 UPSTREAM: https://github.com/unicode-org/icu4x
 TEXT: f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2 [crate] LICENSE
@@ -1439,6 +1439,11 @@ PACKAGE: zlib-rs 0.6.8
 DECLARED-LICENSE: Zlib
 UPSTREAM: https://github.com/trifectatechfoundation/zlib-rs
 TEXT: ae078f5c300de75464ac3feafe98111bd27ce41d226d95d30adc280479517ac2 [crate] LICENSE
+
+PACKAGE: zmij 1.0.23
+DECLARED-LICENSE: MIT
+UPSTREAM: https://github.com/dtolnay/zmij
+TEXT: 23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3 [crate] LICENSE-MIT
 
 PACKAGE: zopfli 0.8.3
 DECLARED-LICENSE: Apache-2.0
